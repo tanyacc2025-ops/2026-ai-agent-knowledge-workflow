@@ -15,3 +15,20 @@ build/
 .idea/
 *.sublime-workspace
 *.sublime-project
+
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.*
+
+# Large media & generated local databases
+*.mp4
+*.webm
+*.mp3
+*.m4a
+*.db
+*.sqlite
+*.sqlite3
