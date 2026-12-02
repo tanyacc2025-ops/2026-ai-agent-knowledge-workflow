@@ -32,3 +32,6 @@ credentials.*
 *.db
 *.sqlite
 *.sqlite3
+
+# Embedded standalone git repositories
+AI_AgentEP01_用 Agent 來學習 Agent/
